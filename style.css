@@ -1,0 +1,256 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    min-height: 100vh;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* 主页样式 */
+.main-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.site-title {
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: #2c3e50;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.story-link-container {
+    text-align: center;
+}
+
+.story-link {
+    display: inline-block;
+    padding: 3rem 4rem;
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #e8f4f8;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #2c3e50;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.story-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border-color: #74b9ff;
+}
+
+.story-link h2 {
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.story-link p {
+    font-size: 1.1rem;
+    color: #74b9ff;
+    font-weight: 300;
+}
+
+.main-footer {
+    text-align: right;
+}
+
+.catalog-link {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #7f8c8d;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.catalog-link:hover {
+    background: #fff;
+    color: #2c3e50;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* 故事页面样式 */
+.story-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.story-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+}
+
+.story-content {
+    font-size: 1.2rem;
+    line-height: 2;
+    color: #34495e;
+    text-align: justify;
+}
+
+.story-content p {
+    margin-bottom: 2rem;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 3rem;
+    padding: 1rem 2rem;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #7f8c8d;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    background: #e9ecef;
+    color: #2c3e50;
+}
+
+/* 目录页面样式 */
+.catalog-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.catalog-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+}
+
+.catalog-list {
+    list-style: none;
+}
+
+.catalog-item {
+    margin-bottom: 1.5rem;
+}
+
+.catalog-link-item {
+    display: block;
+    padding: 1.5rem;
+    background: rgba(248, 249, 250, 0.8);
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #2c3e50;
+    transition: all 0.3s ease;
+}
+
+.catalog-link-item:hover {
+    background: #f8f9fa;
+    border-color: #74b9ff;
+    transform: translateX(10px);
+}
+
+.catalog-item-title {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.catalog-item-desc {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .site-title {
+        font-size: 2.2rem;
+    }
+    
+    .story-link {
+        padding: 2rem 3rem;
+    }
+    
+    .story-link h2 {
+        font-size: 1.8rem;
+    }
+    
+    .story-container,
+    .catalog-container {
+        padding: 1.5rem;
+    }
+    
+    .story-title,
+    .catalog-title {
+        font-size: 2rem;
+    }
+    
+    .story-content {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-title {
+        font-size: 1.8rem;
+    }
+    
+    .story-link {
+        padding: 1.5rem 2rem;
+    }
+    
+    .story-link h2 {
+        font-size: 1.5rem;
+    }
+    
+    .main-footer {
+        text-align: center;
+    }
+}
